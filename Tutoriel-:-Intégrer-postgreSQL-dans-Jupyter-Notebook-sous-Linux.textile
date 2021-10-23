@@ -1,0 +1,85 @@
+
+***
+
+Voici un tutoriel pour installer les logiciels nécessaires sous Linux afin d'intégrer PostgreSQL dans Jupyter Notebook 👍
+
+***
+
+Vous allez d’abord ouvrir un terminal et on va commencer par installer postgres pour ça on va utiliser les commandes suivantes :
+<pre><code>sudo apt install postgresql-12</code></pre>
+
+Il va vous demandez votre mot de passe pour pouvoir continuer l’installation.
+
+!https://user-images.githubusercontent.com/92891191/138572728-3b450e48-f40e-4848-a854-1026927b8266.png!
+
+Mettez *Y* ou *O* selon la proposition que vous avez pour continuer l’installation
+
+!https://user-images.githubusercontent.com/92891191/138572750-5080773b-69bf-4970-bf41-1677ff1eeaf3.png!
+
+L’installation de postgres est terminée il faut maintenant le lancer et changer le mot de passe de postgres ! Pour ça ont utilise les commandes suivantes :
+<pre><code>sudo service postgresql start</code></pre>
+<pre><code>sudo su – postgres</code></pre>
+<pre><code>psql</code></pre>
+
+!https://user-images.githubusercontent.com/92891191/138572861-79674aac-e97e-4273-bb42-4cbcef5f9bd4.png!
+
+Vous avez lancé postgres, maintenant on va changer le mot de passe de postgres pour ça ont utilise la commande : 
+<pre><code>\password</code></pre>
+
+!https://user-images.githubusercontent.com/92891191/138572892-f68d2c37-000d-4815-8714-aa0a81f80e9b.png!
+
+Vous pouvez mettre votre nouveau mot de passe !
+*!!! ATTENTION !!! | Lorsque vous écrivez, votre MOT DE PASSE ne s’affiche pas ! Ce n’est pas un bug.*
+Vous pouvez maintenant fermer votre terminal et en ouvrir un nouveau.
+
+***
+On va maintenant installer jupyter et toutes les autres extensions pour faire fonctionner notre notebook.
+Pour pouvoir utiliser les commandes en *pip*, il va falloir installer python3-pip avec la commande suivante :
+<pre><code>sudo apt install python3-pip</code></pre>
+
+!https://user-images.githubusercontent.com/92891191/138572966-6337693e-b617-4330-a48a-e8eac4b3fc55.png!
+
+Mettez *Y* ou *O* selon la proposition que vous avez pour continuer l’installation.
+
+!https://user-images.githubusercontent.com/92891191/138573006-27943c27-2bf6-4155-80c8-1da20ce10cd1.png!
+
+Maintenant que l’installation de python3-pip est terminée on peut installer jupyter et toutes les autres applications, commençons avec jupyter taper sur votre terminal la commande suivante :
+<pre><code>pip3 install jupyter</code></pre>
+
+!https://user-images.githubusercontent.com/92891191/138573040-104d66ad-c008-4f51-b53b-7bd677451458.png!
+
+Installons maintenant ipython-sql : 
+<pre><code>pip install ipython-sql</code></pre>
+
+!https://user-images.githubusercontent.com/92891191/138573057-db0d29e5-2b22-4038-b039-d02b62dc382d.png!
+
+Installons sqlalchemy : 
+<pre><code>pip install sqlalchemy</code></pre>
+
+!https://user-images.githubusercontent.com/92891191/138573085-eb2ea19c-3ac3-462a-ab86-e371f4b8aa56.png!
+
+Et terminons avec psycopg2 : *[ceci peut ne pas fonctionner ce n’est pas grave]*
+<pre><code>pip install psycopg2</code></pre>
+
+!https://user-images.githubusercontent.com/92891191/138573122-e439adf8-ba9f-479d-87bd-c51b10e967eb.png!
+
+***
+
+Maintenant que tout ceci est fait, on va installer le script suivant, télécharger le "ici":https://drive.google.com/file/d/1ZcfAmHLevmeMR7m4obOsNpmd3dTfy-sm/view
+
+Après l’avoir téléchargé vous allez faire les commandes suivantes :
+<pre><code>cd Téléchargements OU cd Downloads</code></pre> 
+<pre><code>chmod +x install_python_env.sh</code></pre>
+<pre><code>./install_python_env.sh</code></pre>
+
+!https://user-images.githubusercontent.com/92891191/138573190-69d96564-7f81-425f-ae02-71828445f3aa.png!
+
+Après avoir terminé tout ceci *vous devez redémarré votre machine.*
+Vous pouvez maintenant lancer jupyter notebook et utiliser Postgres avec :
+<pre><code>jupyter notebook</code></pre>
+
+!https://user-images.githubusercontent.com/92891191/138573260-c4283e98-4a96-40d8-a479-264d3d33a97f.png!
+
+!https://user-images.githubusercontent.com/92891191/138573269-2e9f5bcd-5ed1-4d82-a95f-0ecec7c61f08.png!
+
+Et voilà tout fonctionne !
