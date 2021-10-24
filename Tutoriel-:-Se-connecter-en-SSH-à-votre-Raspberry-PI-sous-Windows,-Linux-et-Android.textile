@@ -1,0 +1,117 @@
+
+***
+
+Voici un tutoriel pour se connecter à sa Raspberry PI en SSH sur différent appareil en particulier sous Windows, sous Linux et sous Android.
+Avant de commencer vous devez connaître l’IP de votre Raspberry PI afin de vous connecter en SSH a l’appareil.
+
+***
+
+bq. *WINDOWS*
+
+***
+
+Commençons avec Windows, on va utiliser un logiciel qui se nomme « PUTTY », vous pouvez le télécharger "ici":https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html.
+Après avoir téléchargé le logiciel, suivez les étapes suivantes pour l’installer :
+
+Lancer putty-64bit-0.76-installer.exe :
+
+!https://user-images.githubusercontent.com/92891191/138590116-74f3771b-d973-4e76-b79e-b66ac83a668b.png!
+
+
+Vous pouvez maintenant suivre les images ci-dessous pour installer Putty :
+
+!https://user-images.githubusercontent.com/92891191/138590138-4a79da8c-1044-4ca2-bf49-23ffd4999091.png!
+
+!https://user-images.githubusercontent.com/92891191/138590139-eb295e4e-542f-47c4-b883-6da8927279b9.png!
+
+!https://user-images.githubusercontent.com/92891191/138590142-3f01d02c-cba1-4e13-a8ae-3b7e01ad49d4.png!
+
+!https://user-images.githubusercontent.com/92891191/138590145-8594c254-29db-4796-b04a-aebc57df3898.png!
+
+L'installation se fait !
+
+!https://user-images.githubusercontent.com/92891191/138590148-d0ba4f8a-032d-4d31-bf99-d773936496dd.png!
+
+Décocher *"View README file"*
+
+!https://user-images.githubusercontent.com/92891191/138590150-a6d3617b-56d8-4a07-9287-5cd82c60774c.png!
+
+Ouvrer maintenant Putty
+
+!https://user-images.githubusercontent.com/92891191/138590243-bea16753-26bb-45ba-9740-e035a9380845.png!
+
+Voici la page que vous allez avoir, vous devez écrire dans la case en rouge *PI@_IP_DE_VOTRE_RASPBERRY*, ensuite vous devrez cliquer sur *"open"* pour vous connectez à la Raspberry.
+
+!https://user-images.githubusercontent.com/92891191/138590245-8eeadb6f-20ce-45c2-8730-cd27d3cefaaf.png!
+
+Vous allez avoir un message qui vous demande si vous voulez vous connectez, cliquer sur *"accept"*
+
+!https://user-images.githubusercontent.com/92891191/138590248-448a6727-4f6f-465b-9357-fa4443b8d8b0.png!
+
+Une nouvelle page apparaît ! Elle vous demande le mot de passe de votre Raspberry, entrez votre mot de passe pour vous connecter.
+
+!https://user-images.githubusercontent.com/92891191/138590249-56726717-c181-4943-840e-f42d5590fca2.png!
+
+Et voilà vous êtes connecté en SSH à votre Raspberry PI sous WINDOWS.
+
+!https://user-images.githubusercontent.com/92891191/138590250-c3673517-9ab6-4917-bc54-10a59453d4c3.png!
+
+***
+
+bq. *LINUX*
+
+***
+
+Maintenant on va voir comment vous connectez en SSH sous linux à votre Raspberry PI, vous n’avez pas besoin de logiciel en particulier.
+
+Vous allez ouvrir un terminal et taper la commande suivante :
+<pre><code>ssh pi@_IP_DE_VOTRE_RASPBERRY</code></pre>
+!https://user-images.githubusercontent.com/92891191/138590627-ee5a97ae-0a6f-4058-8b69-8c45a878192a.png!
+
+Vous allez avoir un message qui va s’afficher écrivez dans le terminal <code>YES</code>.
+
+!https://user-images.githubusercontent.com/92891191/138590685-c8e30059-c582-4261-8cfd-24353deffe51.png!
+
+Un nouveau massage apparaît ! Elle vous demande le mot de passe de votre Raspberry, entrez votre mot de passe pour vous connecter.
+
+!https://user-images.githubusercontent.com/92891191/138590711-fbf5f40f-698b-44d1-8d58-f2d03449587e.png!
+
+Et voilà vous êtes connecté en SSH à votre Raspberry PI sous LINUX.
+
+!https://user-images.githubusercontent.com/92891191/138590735-09767930-5e29-4041-864c-bb71e88c2fd6.png!
+
+***
+
+bq. ANDROID
+
+***
+
+On passe maintenant sous Android !
+
+Il va falloir installer l’application *"ConnectBot":https://play.google.com/store/apps/details?id=org.connectbot&hl=fr&gl=US*
+
+!https://user-images.githubusercontent.com/92891191/138591301-10154fad-3e8c-4ba2-addd-965a287f8874.png!
+
+Après avoir installé l’application cliquée sur le *+*
+
+!https://user-images.githubusercontent.com/92891191/138591510-f22684a2-548a-453d-9675-cca84512b731.png!
+
+Voici la page que vous allez avoir, vous devez écrire dans la case en rouge *PI@_IP_DE_VOTRE_RASPBERRY*, puis il faudra cliquer sur le *+*.
+
+!https://user-images.githubusercontent.com/92891191/138591564-281920ef-98ea-4143-9dd3-da6ed26d714f.png!
+
+Cliqué sur *PI@_IP_DE_VOTRE_RASPBERRY*.
+
+!https://user-images.githubusercontent.com/92891191/138591596-fd377473-5ee4-459a-8cdf-2f6cd774bb22.png!
+
+Cliquer maintenant sur *« oui »*
+
+!https://user-images.githubusercontent.com/92891191/138591689-af9cdb30-4013-4c09-b399-5830e80a1665.png!
+
+Entrez le mot de passe de votre Raspberry PI.
+
+!https://user-images.githubusercontent.com/92891191/138591735-f6f5f7e7-f648-4d4c-990c-5527b551cc8f.png!
+
+Et voilà vous êtes connecté en SSH à votre Raspberry PI sous ANDROID.
+
+!https://user-images.githubusercontent.com/92891191/138591779-b18d0e16-343e-4fd1-b47f-bf0f91b0ba71.png!
