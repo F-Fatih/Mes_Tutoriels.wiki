@@ -74,7 +74,7 @@ Après l’avoir téléchargé vous allez faire les commandes suivantes :
 
 !https://user-images.githubusercontent.com/92891191/138573190-69d96564-7f81-425f-ae02-71828445f3aa.png!
 
-Après avoir terminé tout ceci *vous devez redémarré votre machine.*
+Après avoir terminé tout ceci *vous devez redémarrer votre machine.*
 Vous pouvez maintenant lancer jupyter notebook et utiliser Postgres avec :
 <pre><code>jupyter notebook</code></pre>
 
