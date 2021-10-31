@@ -1,7 +1,7 @@
 
 ***
 
-Je vous propose un nouveau tutoriel pour installer Raspbian sous une machine virtuelle. <br>
+Je vous propose un nouveau tutoriel pour installer Raspbian sur une machine virtuelle. <br>
 On va utiliser pour cela le logiciel VMware voici le lien du tutoriel dans laquelle je vous apprends à l’installer : [Tutoriel : Création Machine Virtuelle.](https://github.com/F-Fatih/Tutoriels/wiki/Tutoriel-:-Cr%C3%A9ation-Machine-Virtuelle) <br> 
 Il faudra également télécharger l'iso de Raspbian juste [ici.](https://www.raspberrypi.com/software/raspberry-pi-desktop/) <br>
 
