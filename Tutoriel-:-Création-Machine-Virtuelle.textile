@@ -1,5 +1,5 @@
 Dans ce tuto je vais vous apprendre à créer une machine virtuelle avec différent système d’exploitation.
-On va d’abord installer le logiciel VMware qui permet de créer les machines virtuelle, puis on verra les différents types d’installation des systèmes d’exploitation.
+On va d’abord installer le logiciel VMware qui permet de créer les machines virtuelles, puis on verra les différents types d’installation des systèmes d’exploitation.
 Commençons par télécharger le logiciel "ici":https://www.vmware.com/fr/products/workstation-pro/workstation-pro-evaluation.html
 Après avoir téléchargé le fichier, suivez les images qui sont juste en bas 👇👇👇
 
@@ -298,7 +298,7 @@ C'est bientôt fini plus que quelque minute à attendre histoire que Windows se 
 !https://user-images.githubusercontent.com/92891191/138526180-a7f0e2f5-d413-47e0-aa9c-1d4b98c7618a.PNG!
 
 
-Et voilà ! C'est fini BRAVO vous avez installer Windows sur une machine virtuelle.
+Et voilà ! C'est fini BRAVO vous avez installé Windows sur une machine virtuelle.
 
 !https://user-images.githubusercontent.com/92891191/138526182-b5b8d516-c08a-4ef9-9979-d003a849c4ce.PNG!
 
